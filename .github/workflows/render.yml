@@ -1,0 +1,46 @@
+name: render
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: 00-setup/engine/package-lock.json
+
+      - name: Install deps
+        working-directory: 00-setup/engine
+        run: npm ci --no-audit --no-fund
+
+      - name: Ensure Remotion browser
+        working-directory: 00-setup/engine
+        run: npx remotion browser ensure
+
+      - name: Type check
+        working-directory: 00-setup/engine
+        run: npx tsc -p .
+
+      - name: Render 1080p
+        working-directory: 00-setup/engine
+        run: npx remotion render DyatlovPass out/dyatlov.mp4 --concurrency=4 --gl=swangle --codec=h264 --crf=18
+
+      - name: Probe
+        working-directory: 00-setup/engine
+        run: |
+          ls -lh out
+          ffprobe -v error -show_entries format=duration,size:stream=width,height,codec_name,nb_frames -of default=nw=1 out/dyatlov.mp4
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dyatlov-mp4
+          path: 00-setup/engine/out/dyatlov.mp4
+          retention-days: 7
