@@ -1,0 +1,68 @@
+name: finalize
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run id that produced the chunk-* artifacts"
+        required: true
+
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch rendered parts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: parts
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - name: Concat, audio, derivatives
+        run: |
+          set -e
+          ls parts | sort -V | head -3
+          : > list.txt
+          for i in $(seq 0 18); do echo "file '$PWD/parts/chunk-$i/part.mp4'" >> list.txt; done
+          wc -l list.txt
+          ffmpeg -v error -f concat -safe 0 -i list.txt -c copy video_silent.mp4
+          echo "--- silent concat ---"
+          ffprobe -v error -show_entries format=duration:stream=nb_frames -of default=nw=1 video_silent.mp4
+          mkdir -p out
+          ffmpeg -v error -y -i video_silent.mp4 -i 00-setup/engine/public/dyatlov-pass/mix.mp3 \
+            -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart out/dyatlov-1080p-master.mp4
+          ffmpeg -v error -y -i out/dyatlov-1080p-master.mp4 -c:v libx264 -preset medium -crf 27 \
+            -pix_fmt yuv420p -movflags +faststart -c:a copy out/dyatlov-1080p-web.mp4
+          ffmpeg -v error -y -i out/dyatlov-1080p-master.mp4 -vf scale=1280:-2 -c:v libx264 -preset medium -crf 28 \
+            -pix_fmt yuv420p -movflags +faststart -c:a aac -b:a 128k out/dyatlov-720p-review.mp4
+          for f in out/*.mp4; do echo "== $f"; ls -lh "$f"
+            ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,nb_frames -of default=nw=1 "$f"
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dyatlov-final
+          path: out/*.mp4
+          retention-days: 5
+
+      - name: Publish public release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view dyatlov-render >/dev/null 2>&1 || \
+            gh release create dyatlov-render --title "Dyatlov Pass (1959) - render" \
+              --notes "The Dyatlov Pass Incident (1959) - archival documentary short. 1080p master, 1080p web copy, 720p review copy. No login required to download."
+          gh release upload dyatlov-render out/dyatlov-720p-review.mp4 out/dyatlov-1080p-web.mp4 --clobber
+          gh release upload dyatlov-render out/dyatlov-1080p-master.mp4 --clobber
+          gh release view dyatlov-render --json assets -q '.assets[]|"ASSET \(.name) \(.size/1048576|floor)MB"'
