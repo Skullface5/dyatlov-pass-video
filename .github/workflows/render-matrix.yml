@@ -1,0 +1,70 @@
+name: render-matrix
+on:
+  workflow_dispatch:
+
+jobs:
+  chunk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: 00-setup/engine/package-lock.json
+      - name: Install deps
+        working-directory: 00-setup/engine
+        run: npm ci --no-audit --no-fund
+      - name: Remotion browser
+        working-directory: 00-setup/engine
+        run: npx remotion browser ensure
+      - name: Frame range
+        id: r
+        run: |
+          N=12335
+          S=$(( ${{ matrix.chunk }} * N / 4 ))
+          E=$(( ((${{ matrix.chunk }} + 1) * N / 4) - 1 ))
+          if [ ${{ matrix.chunk }} -eq 3 ]; then E=$((N - 1)); fi
+          echo "range=$S-$E" >> "$GITHUB_OUTPUT"
+      - name: Render chunk
+        working-directory: 00-setup/engine
+        run: |
+          npx remotion render DyatlovPass out/part.mp4 \
+            --frames=${{ steps.r.outputs.range }} --muted \
+            --concurrency=4 --gl=swangle --codec=h264 --crf=18
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: 00-setup/engine/out/part.mp4
+          retention-days: 3
+
+  mux:
+    needs: chunk
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: parts
+      - name: Concat + lay audio
+        run: |
+          set -e
+          for i in 0 1 2 3; do echo "file '$PWD/parts/chunk-$i/part.mp4'" >> list.txt; done
+          cat list.txt
+          ffmpeg -v error -f concat -safe 0 -i list.txt -c copy video_silent.mp4
+          ffmpeg -v error -i video_silent.mp4 -i 00-setup/engine/public/dyatlov-pass/mix.mp3 \
+            -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest out/dyatlov.mp4
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,nb_frames \
+            -of default=nw=1 out/dyatlov.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dyatlov-mp4
+          path: out/dyatlov.mp4
+          retention-days: 7
