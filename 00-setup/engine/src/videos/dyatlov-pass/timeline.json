@@ -4,140 +4,182 @@
  "ev": {
   "l0_0_0": {
    "kind": "type",
-   "t": 0.6,
+   "t": 0.66,
    "text": "TENT CUT FROM INSIDE",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l0_1_0": {
    "kind": "type",
-   "t": 5.35,
+   "t": 5.41,
    "text": "NINE RAN INTO THE NIGHT",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l0_2_0": {
    "kind": "type",
-   "t": 12.17,
+   "t": 12.23,
    "text": "-25 C\u00b0",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l0_2_1": {
    "kind": "type",
-   "t": 13.67,
+   "t": 13.73,
    "text": "NO BOOTS",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l0_3_0": {
    "kind": "type",
-   "t": 17.35,
+   "t": 17.41,
    "text": "IGOR DYATLOV",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l0_3_1": {
    "kind": "type",
-   "t": 18.55,
+   "t": 18.61,
    "text": "LEADER \u00b7 AGE 23",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l0_4_0": {
    "kind": "type",
-   "t": 24.0,
+   "t": 24.06,
    "text": "KHOLAT SYAKHL",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l0_4_1": {
    "kind": "type",
-   "t": 24.8,
+   "t": 24.86,
    "text": "\"DEAD MOUNTAIN\"",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l0_5_0": {
    "kind": "type",
-   "t": 32.48,
-   "text": "BARE  \u00b7  EXPOSED  \u00b7  WIND-SCOURED",
-   "cps": 24,
+   "t": 32.54,
+   "text": "BARE \u00b7 EXPOSED \u00b7 WIND-SCOURED",
+   "cps": 26,
    "ding": false
   },
   "l0_6_0": {
    "kind": "type",
-   "t": 39.58,
+   "t": 39.64,
    "text": "WHY ABANDON SHELTER?",
-   "cps": 24,
+   "cps": 26,
+   "ding": false
+  },
+  "l0_7_0": {
+   "kind": "type",
+   "t": 45.96,
+   "text": "BOOTS LEFT INSIDE",
+   "cps": 26,
    "ding": false
   },
   "l1_0_0": {
    "kind": "type",
    "t": 56.8,
    "text": "URAL POLYTECHNIC INSTITUTE",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l1_0_1": {
    "kind": "type",
    "t": 57.5,
-   "text": "TEN STUDENTS",
-   "cps": 24,
+   "text": "TEN SET OUT",
+   "cps": 26,
    "ding": false
   },
   "l1_1_0": {
    "kind": "type",
-   "t": 74.15,
-   "text": "IGOR DYATLOV",
-   "cps": 24,
-   "ding": false
-  },
-  "l1_1_1": {
-   "kind": "type",
-   "t": 75.15,
-   "text": "PLANNED THE ROUTE",
-   "cps": 24,
+   "t": 65.28,
+   "text": "THE ROUTE FROM VIZHAY",
+   "cps": 26,
    "ding": false
   },
   "l1_2_0": {
    "kind": "type",
-   "t": 91.5,
-   "text": "YURI YUDIN",
-   "cps": 24,
+   "t": 74.15,
+   "text": "IGOR DYATLOV",
+   "cps": 26,
    "ding": false
   },
   "l1_2_1": {
    "kind": "type",
-   "t": 92.3,
-   "text": "TURNED BACK \u00b7 ONLY SURVIVOR",
-   "cps": 24,
+   "t": 75.15,
+   "text": "PLANNED THE ROUTE",
+   "cps": 26,
    "ding": false
   },
   "l1_3_0": {
    "kind": "type",
-   "t": 108.38,
+   "t": 88.78,
    "text": "1 FEBRUARY 1959",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l1_3_1": {
    "kind": "type",
-   "t": 109.78,
+   "t": 89.98,
+   "text": "THE PASS",
+   "cps": 26,
+   "ding": false
+  },
+  "l1_4_0": {
+   "kind": "type",
+   "t": 96.28,
+   "text": "YURI YUDIN",
+   "cps": 26,
+   "ding": false
+  },
+  "l1_4_1": {
+   "kind": "type",
+   "t": 97.08,
+   "text": "ONE TURNED BACK \u00b7 TEN BECAME NINE",
+   "cps": 26,
+   "ding": false
+  },
+  "l1_5_0": {
+   "kind": "type",
+   "t": 104.28,
+   "text": "OTORTEN \u00b7 1,234 M",
+   "cps": 26,
+   "ding": false
+  },
+  "l1_6_0": {
+   "kind": "type",
+   "t": 112.18,
+   "text": "1 FEBRUARY 1959",
+   "cps": 26,
+   "ding": false
+  },
+  "l1_6_1": {
+   "kind": "type",
+   "t": 113.58,
    "text": "THE LAST PHOTOGRAPH",
-   "cps": 24,
+   "cps": 26,
+   "ding": false
+  },
+  "l1_7_0": {
+   "kind": "type",
+   "t": 119.28,
+   "text": "NEVER CAME BACK",
+   "cps": 26,
    "ding": false
   },
   "t1_0": {
    "kind": "type",
-   "t": 52.08,
+   "t": 52.06,
    "text": "JANUARY 1959",
    "cps": 18,
    "ding": false
   },
   "t1_1": {
    "kind": "type",
-   "t": 53.4,
+   "t": 53.38,
    "text": "NORTHERN URALS  \u00b7  CATEGORY III",
    "cps": 18,
    "ding": false
@@ -146,576 +188,490 @@
    "kind": "type",
    "t": 126.82,
    "text": "1.5 KM TO THE TREELINE",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l2_1_0": {
    "kind": "type",
-   "t": 140.45,
-   "text": "CAMERA LEFT BEHIND",
-   "cps": 24,
-   "ding": false
-  },
-  "l2_1_1": {
-   "kind": "type",
-   "t": 141.45,
-   "text": "STILL ON ITS STRAP",
-   "cps": 24,
+   "t": 133.47,
+   "text": "NINE WALKED OUT",
+   "cps": 26,
    "ding": false
   },
   "l2_2_0": {
    "kind": "type",
-   "t": 145.9,
-   "text": "-30 C\u00b0",
-   "cps": 24,
+   "t": 140.45,
+   "text": "CAMERA LEFT BEHIND",
+   "cps": 26,
+   "ding": false
+  },
+  "l2_2_1": {
+   "kind": "type",
+   "t": 141.45,
+   "text": "STILL ON ITS STRAP",
+   "cps": 26,
    "ding": false
   },
   "l2_3_0": {
    "kind": "type",
-   "t": 159.4,
-   "text": "A WEEK LATE",
-   "cps": 24,
-   "ding": false
-  },
-  "l2_3_1": {
-   "kind": "type",
-   "t": 160.5,
-   "text": "SEARCH PARTY",
-   "cps": 24,
+   "t": 145.9,
+   "text": "-30 C\u00b0",
+   "cps": 26,
    "ding": false
   },
   "l2_4_0": {
    "kind": "type",
-   "t": 173.75,
-   "text": "TENT FOUND \u00b7 COLLAPSED",
-   "cps": 24,
+   "t": 152.67,
+   "text": "THE TRAIL ENDS",
+   "cps": 26,
    "ding": false
   },
   "l2_5_0": {
    "kind": "type",
-   "t": 178.6,
-   "text": "BOOTS AND CLOTHES",
-   "cps": 24,
+   "t": 159.4,
+   "text": "A WEEK LATE",
+   "cps": 26,
    "ding": false
   },
   "l2_5_1": {
    "kind": "type",
-   "t": 179.4,
-   "text": "LAID OUT NEATLY",
-   "cps": 24,
+   "t": 160.5,
+   "text": "SEARCH PARTY",
+   "cps": 26,
    "ding": false
   },
   "l2_6_0": {
    "kind": "type",
-   "t": 195.8,
-   "text": "FIRE AT THE CEDAR",
-   "cps": 24,
+   "t": 166.17,
+   "text": "SEARCHERS ON SKIS",
+   "cps": 26,
    "ding": false
   },
-  "l2_6_1": {
+  "l2_7_0": {
+   "kind": "type",
+   "t": 173.75,
+   "text": "TENT FOUND \u00b7 COLLAPSED",
+   "cps": 26,
+   "ding": false
+  },
+  "l2_8_0": {
+   "kind": "type",
+   "t": 178.6,
+   "text": "BOOTS AND CLOTHES",
+   "cps": 26,
+   "ding": false
+  },
+  "l2_8_1": {
+   "kind": "type",
+   "t": 179.4,
+   "text": "LAID OUT NEATLY",
+   "cps": 26,
+   "ding": false
+  },
+  "l2_9_0": {
+   "kind": "type",
+   "t": 184.67,
+   "text": "INSIDE THE TENT",
+   "cps": 26,
+   "ding": false
+  },
+  "l2_10_0": {
+   "kind": "type",
+   "t": 195.8,
+   "text": "FIRE AT THE CEDAR",
+   "cps": 26,
+   "ding": false
+  },
+  "l2_10_1": {
    "kind": "type",
    "t": 197.7,
    "text": "HYPOTHERMIA",
-   "cps": 24,
+   "cps": 26,
+   "ding": false
+  },
+  "l2_11_0": {
+   "kind": "type",
+   "t": 204.17,
+   "text": "FIRST TWO FOUND",
+   "cps": 26,
+   "ding": false
+  },
+  "l2_12_0": {
+   "kind": "type",
+   "t": 210.67,
+   "text": "FOUR MORE IN THE RAVINE",
+   "cps": 26,
    "ding": false
   },
   "l3_0_0": {
    "kind": "type",
    "t": 232.12,
    "text": "MAY 1959",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l3_0_1": {
    "kind": "type",
    "t": 233.32,
    "text": "THE RAVINE",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l3_1_0": {
    "kind": "type",
-   "t": 267.6,
-   "text": "ODD DETAILS",
-   "cps": 24,
-   "ding": false
-  },
-  "l3_1_1": {
-   "kind": "type",
-   "t": 268.9,
-   "text": "RADIATION TRACES",
-   "cps": 24,
+   "t": 241.66,
+   "text": "CAMERA RECOVERED",
+   "cps": 26,
    "ding": false
   },
   "l3_2_0": {
    "kind": "type",
-   "t": 281.45,
-   "text": "VERDICT",
-   "cps": 24,
+   "t": 250.16,
+   "text": "FOUR IN THE STREAM",
+   "cps": 26,
    "ding": false
   },
   "l3_3_0": {
    "kind": "type",
+   "t": 258.66,
+   "text": "CHEST \u00b7 SKULL \u00b7 TISSUE",
+   "cps": 26,
+   "ding": false
+  },
+  "l3_3_1": {
+   "kind": "type",
+   "t": 259.96,
+   "text": "INJURIES OF GREAT FORCE",
+   "cps": 26,
+   "ding": false
+  },
+  "l3_4_0": {
+   "kind": "type",
+   "t": 267.6,
+   "text": "ODD DETAILS",
+   "cps": 26,
+   "ding": false
+  },
+  "l3_4_1": {
+   "kind": "type",
+   "t": 268.9,
+   "text": "RADIATION TRACES",
+   "cps": 26,
+   "ding": false
+  },
+  "l3_5_0": {
+   "kind": "type",
+   "t": 281.45,
+   "text": "VERDICT",
+   "cps": 26,
+   "ding": false
+  },
+  "l3_6_0": {
+   "kind": "type",
    "t": 293.28,
    "text": "THE FILES CLOSED",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l4_0_0": {
    "kind": "type",
    "t": 296.3,
    "text": "AVALANCHE?",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l4_0_1": {
    "kind": "type",
    "t": 297.7,
    "text": "UFOs \u00b7 KGB \u00b7 YETI \u00b7 SECRET TEST",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l4_1_0": {
    "kind": "type",
-   "t": 311.3,
+   "t": 311.31,
    "text": "2019 \u00b7 CASE REOPENED",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l4_1_1": {
    "kind": "type",
-   "t": 313.9,
+   "t": 313.91,
    "text": "2020 \u00b7 AVALANCHE",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   },
   "l4_2_0": {
    "kind": "type",
-   "t": 330.29,
-   "text": "SLAB AVALANCHE",
-   "cps": 24,
-   "ding": false
-  },
-  "l4_2_1": {
-   "kind": "type",
-   "t": 331.59,
-   "text": "PUZRIN & GAUME \u00b7 2021",
-   "cps": 24,
+   "t": 320.84,
+   "text": "THE CUT LEDGE",
+   "cps": 26,
    "ding": false
   },
   "l4_3_0": {
    "kind": "type",
-   "t": 361.8,
-   "text": "SIGNS OF AVALANCHES",
-   "cps": 24,
+   "t": 330.3,
+   "text": "SLAB AVALANCHE",
+   "cps": 26,
+   "ding": false
+  },
+  "l4_3_1": {
+   "kind": "type",
+   "t": 331.6,
+   "text": "PUZRIN & GAUME \u00b7 2021",
+   "cps": 26,
    "ding": false
   },
   "l4_4_0": {
    "kind": "type",
-   "t": 375.35,
-   "text": "NOT MONSTERS",
-   "cps": 24,
-   "ding": false
-  },
-  "l4_4_1": {
-   "kind": "type",
-   "t": 376.55,
-   "text": "WEEKS IN THE STREAM",
-   "cps": 24,
+   "t": 340.84,
+   "text": "CUT ABOVE THE TENT",
+   "cps": 26,
    "ding": false
   },
   "l4_5_0": {
    "kind": "type",
-   "t": 381.45,
-   "text": "KYSHTYM 1957",
-   "cps": 24,
-   "ding": false
-  },
-  "l4_5_1": {
-   "kind": "type",
-   "t": 382.55,
-   "text": "FALLOUT ON THE CLOTHES",
-   "cps": 24,
+   "t": 350.34,
+   "text": "THE SLAB FELL ON THE TENT",
+   "cps": 26,
    "ding": false
   },
   "l4_6_0": {
    "kind": "type",
-   "t": 404.45,
+   "t": 361.81,
+   "text": "SIGNS OF AVALANCHES",
+   "cps": 26,
+   "ding": false
+  },
+  "l4_7_0": {
+   "kind": "type",
+   "t": 370.34,
+   "text": "BELOW THE TREELINE",
+   "cps": 26,
+   "ding": false
+  },
+  "l4_8_0": {
+   "kind": "type",
+   "t": 381.46,
+   "text": "NOT MONSTERS",
+   "cps": 26,
+   "ding": false
+  },
+  "l4_8_1": {
+   "kind": "type",
+   "t": 382.66,
+   "text": "WEEKS IN THE STREAM",
+   "cps": 26,
+   "ding": false
+  },
+  "l4_9_0": {
+   "kind": "type",
+   "t": 389.84,
    "text": "THE MOUNTAIN CAME TO THEM",
-   "cps": 24,
+   "cps": 26,
    "ding": false
   }
  },
  "sfx": [
   {
-   "t": 0.05,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 0.1,
+   "t": 0.11,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 5.0,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 5.05,
+   "t": 11.98,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 11.92,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 11.97,
+   "t": 23.71,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 17.1,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 17.15,
+   "t": 39.19,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 23.65,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 23.7,
-   "name": "pin",
-   "gain": -16
-  },
-  {
-   "t": 32.13,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 32.18,
-   "name": "pin",
-   "gain": -16
-  },
-  {
-   "t": 39.13,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 39.18,
-   "name": "pin",
-   "gain": -16
-  },
-  {
-   "t": 15.99,
+   "t": 16.05,
    "name": "stamp",
-   "gain": -7
+   "gain": -9
   },
   {
    "t": 56.45,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 56.5,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
    "t": 73.9,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 73.95,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 91.15,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 91.2,
+   "t": 95.93,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 108.13,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 108.18,
+   "t": 111.93,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 79.8,
+   "t": 83.58,
    "name": "whip",
-   "gain": -18
+   "gain": -20
   },
   {
    "t": 126.37,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 126.42,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
    "t": 140.1,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 140.15,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 145.65,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 145.7,
+   "t": 152.32,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 159.05,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 159.1,
+   "t": 165.82,
    "name": "pin",
-   "gain": -16
-  },
-  {
-   "t": 173.4,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 173.45,
-   "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
    "t": 178.25,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 178.3,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
    "t": 195.45,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 195.5,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 226.7,
+   "t": 210.32,
+   "name": "pin",
+   "gain": -23
+  },
+  {
+   "t": 223.87,
    "name": "stamp",
-   "gain": -7
+   "gain": -9
   },
   {
-   "t": 221.96,
+   "t": 219.97,
    "name": "whip",
-   "gain": -18
+   "gain": -20
   },
   {
    "t": 231.87,
-   "name": "paper",
-   "gain": -20
+   "name": "pin",
+   "gain": -23
   },
   {
-   "t": 231.92,
+   "t": 249.81,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
    "t": 267.25,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 267.3,
    "name": "pin",
-   "gain": -16
-  },
-  {
-   "t": 281.1,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 281.15,
-   "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
    "t": 292.93,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 292.98,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 268.9,
+   "t": 268.91,
    "name": "stamp",
-   "gain": -7
+   "gain": -9
   },
   {
-   "t": 286.4,
+   "t": 286.46,
    "name": "stamp",
-   "gain": -7
+   "gain": -9
   },
   {
    "t": 296.05,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 296.1,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 310.85,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 310.9,
+   "t": 320.49,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 329.94,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 329.99,
+   "t": 340.49,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
    "t": 361.45,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 361.5,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 375.0,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 375.05,
+   "t": 381.11,
    "name": "pin",
-   "gain": -16
+   "gain": -23
   },
   {
-   "t": 381.1,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 381.15,
-   "name": "pin",
-   "gain": -16
-  },
-  {
-   "t": 404.1,
-   "name": "paper",
-   "gain": -20
-  },
-  {
-   "t": 404.15,
-   "name": "pin",
-   "gain": -16
-  },
-  {
-   "t": 339.1,
+   "t": 336.04,
    "name": "stamp",
-   "gain": -7
+   "gain": -9
   },
   {
    "t": 51.98,
    "name": "burst",
-   "gain": -14
+   "gain": -16
   },
   {
    "t": 51.98,
    "name": "flash",
-   "gain": -16
+   "gain": -18
   },
   {
    "t": 126.37,
    "name": "burst",
-   "gain": -14
+   "gain": -16
   },
   {
    "t": 126.37,
    "name": "flash",
-   "gain": -16
+   "gain": -18
   },
   {
    "t": 231.86,
    "name": "burst",
-   "gain": -14
+   "gain": -16
   },
   {
    "t": 231.86,
    "name": "flash",
-   "gain": -16
+   "gain": -18
   },
   {
    "t": 296.04,
    "name": "burst",
-   "gain": -14
+   "gain": -16
   },
   {
    "t": 296.04,
    "name": "flash",
-   "gain": -16
+   "gain": -18
   },
   {
    "t": 0,
    "name": "projector",
-   "gain": -27,
+   "gain": -30,
    "loop": true
   }
  ]
