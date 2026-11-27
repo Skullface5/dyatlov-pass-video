@@ -23,15 +23,22 @@ export type Chap = {
     route: { d: string; t: number; dur: number }; texts: { x: number; y: number; text: string; size: number }[] };
 };
 
+// A print must exist BEFORE the camera finishes its transit, otherwise every cut
+// pans to ~0.5 s of empty desk with the outgoing print clipped at the frame edge
+// (46 of those per film reads as a flicker). Drop-in starts one transit early;
+// labels still type on the narration cue (p.t + dt), untouched.
+const T0 = (p: Prn) => Math.max(0, p.t - 0.55);
+
 const keysFor = (p: Prn): K[] => {
-  const k: K[] = [{ t: p.t, x: p.pos[0], y: p.pos[1], s: 1, r: p.r }];
+  const t0 = T0(p);
+  const k: K[] = [{ t: t0, x: p.pos[0], y: p.pos[1], s: 1, r: p.r }];
   if (p.shrink) k.push({ t: p.shrink.t, x: p.shrink.x, y: p.shrink.y, s: p.shrink.s, r: p.shrink.r });
-  else k.push({ t: p.t + 0.2, x: p.pos[0], y: p.pos[1], s: 1, r: p.r });
+  else k.push({ t: t0 + 0.2, x: p.pos[0], y: p.pos[1], s: 1, r: p.r });
   return k;
 };
 
 const PrintView: React.FC<{ p: Prn }> = ({ p }) => (
-  <WPrint src={"dyatlov-pass/" + p.src} aspect={p.aspect} w={p.w} keys={keysFor(p)} t0={p.t} from={[0, -90, 7]}>
+  <WPrint src={"dyatlov-pass/" + p.src} aspect={p.aspect} w={p.w} keys={keysFor(p)} t0={T0(p)} from={[0, -90, 7]}>
     {p.labels.map((lb, i) => {
       const red = lb.color === "red";
       const style: React.CSSProperties = red

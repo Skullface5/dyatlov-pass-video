@@ -470,6 +470,13 @@
    "text": "THE MOUNTAIN CAME TO THEM",
    "cps": 26,
    "ding": false
+  },
+  "l4_10_0": {
+   "kind": "type",
+   "t": 400.34,
+   "text": "A HARD CASE TO CLOSE",
+   "cps": 26,
+   "ding": false
   }
  },
  "sfx": [
@@ -620,6 +627,11 @@
   },
   {
    "t": 381.11,
+   "name": "pin",
+   "gain": -23
+  },
+  {
+   "t": 399.99,
    "name": "pin",
    "gain": -23
   },
