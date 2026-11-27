@@ -10,6 +10,8 @@ jobs:
   compress:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    permissions:
+      contents: write
     steps:
       - name: Fetch master render
         uses: actions/download-artifact@v4
@@ -37,3 +39,13 @@ jobs:
           name: dyatlov-web
           path: out/
           retention-days: 7
+
+      - name: Publish public release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view dyatlov-render >/dev/null 2>&1 || \
+            gh release create dyatlov-render --title "Dyatlov Pass (1959) - render" \
+              --notes "Dyatlov Pass Incident (1959) - archival documentary. Files: 1080p web copy, 720p review copy."
+          gh release upload dyatlov-render out/*.mp4 --clobber
+          gh release view dyatlov-render --json assets -q '.assets[]|"\(.name) \(.size/1048576|floor)MB \(.url)"'
