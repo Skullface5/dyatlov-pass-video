@@ -41,7 +41,7 @@ jobs:
           ffprobe -v error -show_entries format=duration:stream=nb_frames -of default=nw=1 video_silent.mp4
           mkdir -p out
           ffmpeg -v error -y -i video_silent.mp4 -i 00-setup/engine/public/dyatlov-pass/mix.mp3 \
-            -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart out/dyatlov-1080p-master.mp4
+            -c:v copy -c:a aac -b:a 192k -ar 48000 -ac 2 -shortest -movflags +faststart out/dyatlov-1080p-master.mp4
           ffmpeg -v error -y -i out/dyatlov-1080p-master.mp4 -c:v libx264 -preset medium -crf 27 \
             -pix_fmt yuv420p -movflags +faststart -c:a copy out/dyatlov-1080p-web.mp4
           ffmpeg -v error -y -i out/dyatlov-1080p-master.mp4 -vf scale=1280:-2 -c:v libx264 -preset medium -crf 28 \
