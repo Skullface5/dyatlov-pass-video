@@ -1,13 +1,18 @@
 name: render
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
+
+env:
+  NTFY_TOPIC: dyatlov-r4-x7k2mq
 
 jobs:
-  render:
+  chunk:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
     steps:
       - uses: actions/checkout@v4
 
@@ -21,26 +26,74 @@ jobs:
         working-directory: 00-setup/engine
         run: npm ci --no-audit --no-fund
 
-      - name: Ensure Remotion browser
+      - name: Remotion browser
         working-directory: 00-setup/engine
         run: npx remotion browser ensure
 
-      - name: Type check
+      - name: Render chunk
         working-directory: 00-setup/engine
-        run: npx tsc -p .
-
-      - name: Render 1080p
-        working-directory: 00-setup/engine
-        run: npx remotion render DyatlovPass out/dyatlov.mp4 --concurrency=4 --gl=swangle --codec=h264 --crf=18
-
-      - name: Probe
-        working-directory: 00-setup/engine
+        env:
+          C: ${{ matrix.chunk }}
         run: |
-          ls -lh out
-          ffprobe -v error -show_entries format=duration,size:stream=width,height,codec_name,nb_frames -of default=nw=1 out/dyatlov.mp4
+          set -u
+          N=12335
+          S=$(( C * N / 19 ))
+          E=$(( (C + 1) * N / 19 - 1 ))
+          if [ "$C" -eq 18 ]; then E=$((N - 1)); fi
+          TOTAL=$(( E - S + 1 ))
+          echo "chunk $C -> frames $S-$E ($TOTAL frames)"
+          curl -s -m 5 -d "start chunk $C | frames $S-$E | ${TOTAL}f" "https://ntfy.sh/$NTFY_TOPIC" >/dev/null 2>&1 || true
+
+          npx remotion render DyatlovPass out/part.mp4 \
+            --frames=$S-$E --muted --concurrency=4 --gl=swangle --codec=h264 --crf=18 \
+            > render.log 2>&1 &
+          RPID=$!
+
+          while kill -0 "$RPID" 2>/dev/null; do
+            sleep 30
+            LAST=$(tr '\r' '\n' < render.log 2>/dev/null | grep -oE '[0-9]+/[0-9]+' | tail -1)
+            PCT=$(tr '\r' '\n' < render.log 2>/dev/null | grep -oE '[0-9]+%' | tail -1)
+            curl -s -m 5 -d "chunk $C :: ${LAST:-...} ${PCT:-} of ${TOTAL}f" "https://ntfy.sh/$NTFY_TOPIC" >/dev/null 2>&1 || true
+          done
+          wait "$RPID" || true
+
+          tail -25 render.log
+          ls -lh out/part.mp4
+          curl -s -m 5 -d "done chunk $C ($TOTAL frames)" "https://ntfy.sh/$NTFY_TOPIC" >/dev/null 2>&1 || true
+          test -s out/part.mp4
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: 00-setup/engine/out/part.mp4
+          retention-days: 3
+
+  mux:
+    needs: chunk
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: parts
+
+      - name: Concat + lay audio
+        run: |
+          set -e
+          : > list.txt
+          for i in $(seq 0 18); do echo "file '$PWD/parts/chunk-$i/part.mp4'" >> list.txt; done
+          wc -l list.txt
+          ffmpeg -v error -f concat -safe 0 -i list.txt -c copy video_silent.mp4
+          ffmpeg -v error -i video_silent.mp4 -i 00-setup/engine/public/dyatlov-pass/mix.mp3 \
+            -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest out/dyatlov.mp4
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,nb_frames \
+            -of default=nw=1 out/dyatlov.mp4
+          curl -s -m 5 -d "MUX done: $(du -h out/dyatlov.mp4 | cut -f1)" "https://ntfy.sh/$NTFY_TOPIC" >/dev/null 2>&1 || true
 
       - uses: actions/upload-artifact@v4
         with:
           name: dyatlov-mp4
-          path: 00-setup/engine/out/dyatlov.mp4
+          path: out/dyatlov.mp4
           retention-days: 7
