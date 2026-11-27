@@ -1,0 +1,39 @@
+name: compress
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run id that produced the dyatlov-mp4 artifact"
+        required: true
+
+jobs:
+  compress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Fetch master render
+        uses: actions/download-artifact@v4
+        with:
+          name: dyatlov-mp4
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: in
+
+      - name: Encode web + review copies
+        run: |
+          set -e
+          ls -lh in
+          ffmpeg -v error -y -i in/dyatlov.mp4 -c:v libx264 -preset medium -crf 27 -pix_fmt yuv420p \
+            -movflags +faststart -c:a aac -b:a 160k out/dyatlov-1080p-web.mp4
+          ffmpeg -v error -y -i in/dyatlov.mp4 -vf scale=1280:-2 -c:v libx264 -preset medium -crf 28 -pix_fmt yuv420p \
+            -movflags +faststart -c:a aac -b:a 128k out/dyatlov-720p-review.mp4
+          for f in out/*.mp4; do
+            echo "== $f"; ls -lh "$f"
+            ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,nb_frames -of default=nw=1 "$f"
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dyatlov-web
+          path: out/
+          retention-days: 7
