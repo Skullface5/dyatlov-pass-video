@@ -68,38 +68,8 @@ jobs:
           path: 00-setup/engine/out/part.mp4
           retention-days: 3
 
-  mux:
-    needs: chunk
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: chunk-*
-          path: parts
-
-      - name: Install ffmpeg
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
-          ffmpeg -version | head -1
-
-      - name: Concat + lay audio
-        run: |
-          set -e
-          : > list.txt
-          for i in $(seq 0 18); do echo "file '$PWD/parts/chunk-$i/part.mp4'" >> list.txt; done
-          wc -l list.txt
-          ffmpeg -v error -f concat -safe 0 -i list.txt -c copy video_silent.mp4
-          ffmpeg -v error -i video_silent.mp4 -i 00-setup/engine/public/dyatlov-pass/mix.mp3 \
-            -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest out/dyatlov.mp4
-          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,nb_frames \
-            -of default=nw=1 out/dyatlov.mp4
-          curl -s -m 5 -d "MUX done: $(du -h out/dyatlov.mp4 | cut -f1)" "https://ntfy.sh/$NTFY_TOPIC" >/dev/null 2>&1 || true
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: dyatlov-mp4
-          path: out/dyatlov.mp4
-          retention-days: 7
+  # NOTE: no mux job here on purpose. Rendering only produces chunk-* artifacts;
+  # the separate finalize.yml workflow (workflow_dispatch + run_id) concatenates
+  # them, lays the audio back on and publishes the Release. Keeping mux in both
+  # places meant downloading 1.5 GB and encoding twice, and this copy was the one
+  # that failed on a missing out/ directory.
