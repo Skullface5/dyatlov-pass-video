@@ -1,0 +1,61 @@
+name: short
+
+on:
+  workflow_dispatch:
+    inputs:
+      part:
+        description: "Part number (1-5)"
+        required: true
+        default: "2"
+      ss:
+        description: "Cut start in the master timeline (seconds)"
+        required: true
+        default: "52.20"
+      t:
+        description: "Cut duration (seconds)"
+        required: true
+        default: "79.70"
+      caps:
+        description: "Captions file under shorts/"
+        required: true
+        default: "captions_p2.ass"
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ffmpeg + fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-dejavu-extra
+          ffmpeg -version | head -1
+          fc-match -f '%{file}\n' 'DejaVu Sans Mono:style=Oblique'
+
+      - name: Fetch 720p review master
+        run: |
+          set -e
+          curl -sSL --retry 5 --retry-all-errors -o src.mp4 \
+            https://github.com/Skullface5/dyatlov-pass-video/releases/download/dyatlov-render/dyatlov-720p-review.mp4
+          ls -lh src.mp4
+
+      - name: Render part ${{ inputs.part }}
+        run: bash shorts/render.sh "${{ inputs.part }}" "${{ inputs.ss }}" "${{ inputs.t }}" "shorts/${{ inputs.caps }}"
+
+      - name: QA stills + probe
+        run: |
+          set -e
+          for ts in 1.5 18 40 65; do
+            ffmpeg -v error -y -ss "$ts" -i "out/short-part${{ inputs.part }}.mp4" -frames:v 1 "out/qa-${{ inputs.part }}-${ts}.jpg"
+          done
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate \
+            -of default=nw=1 "out/short-part${{ inputs.part }}.mp4"
+          ls -lh out/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-part-${{ inputs.part }}
+          path: out/
+          retention-days: 14

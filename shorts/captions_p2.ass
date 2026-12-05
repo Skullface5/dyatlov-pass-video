@@ -1,0 +1,75 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans Mono,62,&H00D2E6EF,&H00554F45,&H00151210,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.28,Cap,,0,0,0,,{\k16}TO {\k32}ANSWER {\k36}IT, {\k12}WE {\k18}HAVE {\k14}TO
+Dialogue: 0,0:00:01.28,0:00:02.34,Cap,,0,0,0,,{\k10}GO {\k26}BACK {\k18}TO {\k52}JANUARY,
+Dialogue: 0,0:00:02.34,0:00:04.00,Cap,,0,0,0,,{\k55}NINETEEN {\k111}FIFTY-NINE.
+Dialogue: 0,0:00:04.00,0:00:05.30,Cap,,0,0,0,,{\k50}CHAPTER {\k16}2. {\k64}THE
+Dialogue: 0,0:00:05.30,0:00:06.74,Cap,,0,0,0,,{\k36}EXPEDITION. {\k108}JANUARY,
+Dialogue: 0,0:00:06.74,0:00:08.50,Cap,,0,0,0,,{\k39}NINETEEN {\k79}FIFTY-NINE. {\k58}THE
+Dialogue: 0,0:00:08.50,0:00:10.10,Cap,,0,0,0,,{\k44}SOVIET {\k54}UNION, {\k40}DEEP {\k22}IN
+Dialogue: 0,0:00:10.10,0:00:11.32,Cap,,0,0,0,,{\k14}THE {\k34}COLD {\k26}WAR. {\k48}TEN
+Dialogue: 0,0:00:11.32,0:00:12.48,Cap,,0,0,0,,{\k50}STUDENTS {\k18}FROM {\k24}THE {\k24}URAL
+Dialogue: 0,0:00:12.48,0:00:13.64,Cap,,0,0,0,,{\k68}POLYTECHNIC {\k48}INSTITUTE
+Dialogue: 0,0:00:13.64,0:00:14.82,Cap,,0,0,0,,{\k32}SET {\k22}OUT {\k14}ON {\k22}A {\k28}SKIING
+Dialogue: 0,0:00:14.82,0:00:15.80,Cap,,0,0,0,,{\k42}EXPEDITION {\k42}THROUGH {\k14}THE
+Dialogue: 0,0:00:15.80,0:00:17.40,Cap,,0,0,0,,{\k36}NORTHERN {\k36}URAL {\k88}MOUNTAINS.
+Dialogue: 0,0:00:17.40,0:00:18.36,Cap,,0,0,0,,{\k10}THIS {\k18}WAS {\k22}NO {\k46}CASUAL {\k58}TRIP.
+Dialogue: 0,0:00:18.36,0:00:20.24,Cap,,0,0,0,,{\k68}IT {\k18}WAS {\k50}GRADED {\k52}CATEGORY
+Dialogue: 0,0:00:20.24,0:00:21.48,Cap,,0,0,0,,{\k28}THREE {\k28}— {\k24}THE {\k44}HARDEST
+Dialogue: 0,0:00:21.48,0:00:22.80,Cap,,0,0,0,,{\k40}CLASS {\k28}OF {\k46}ROUTE. {\k18}DEEP
+Dialogue: 0,0:00:22.80,0:00:24.78,Cap,,0,0,0,,{\k98}SNOW. {\k22}FIERCE {\k78}WIND. {\k18}LONG
+Dialogue: 0,0:00:24.78,0:00:26.86,Cap,,0,0,0,,{\k114}DISTANCES. {\k30}NO {\k64}SUPPORT.
+Dialogue: 0,0:00:26.86,0:00:27.86,Cap,,0,0,0,,{\k44}EVERY {\k30}MEMBER {\k18}OF {\k8}THE
+Dialogue: 0,0:00:27.86,0:00:29.28,Cap,,0,0,0,,{\k28}GROUP {\k20}WAS {\k94}EXPERIENCED.
+Dialogue: 0,0:00:29.28,0:00:30.28,Cap,,0,0,0,,{\k12}THEIR {\k46}LEADER, {\k50}IGOR
+Dialogue: 0,0:00:30.28,0:00:31.24,Cap,,0,0,0,,{\k90}DYATLOV, {\k6}WAS
+Dialogue: 0,0:00:31.24,0:00:32.40,Cap,,0,0,0,,{\k90}TWENTY-THREE. {\k10}HE {\k16}HAD
+Dialogue: 0,0:00:32.40,0:00:32.98,Cap,,0,0,0,,{\k30}PLANNED {\k18}THE {\k46}ENTIRE
+Dialogue: 0,0:00:32.98,0:00:34.78,Cap,,0,0,0,,{\k78}JOURNEY {\k92}HIMSELF. {\k10}THEIR
+Dialogue: 0,0:00:34.78,0:00:36.18,Cap,,0,0,0,,{\k34}GOAL {\k5}WAS {\k38}A {\k40}DISTANT {\k28}PEAK
+Dialogue: 0,0:00:36.18,0:00:37.52,Cap,,0,0,0,,{\k38}CALLED {\k86}OTORTEN. {\k10}THE
+Dialogue: 0,0:00:37.52,0:00:38.54,Cap,,0,0,0,,{\k48}NAME, {\k12}IN {\k14}THE {\k28}MANSI
+Dialogue: 0,0:00:38.54,0:00:40.12,Cap,,0,0,0,,{\k66}LANGUAGE, {\k10}IS {\k5}A {\k82}WARNING.
+Dialogue: 0,0:00:40.12,0:00:41.34,Cap,,0,0,0,,{\k26}ROUGHLY {\k88}TRANSLATED:
+Dialogue: 0,0:00:41.34,0:00:42.82,Cap,,0,0,0,,{\k30}"DON'T {\k28}GO {\k56}THERE." {\k34}FIVE
+Dialogue: 0,0:00:42.82,0:00:44.18,Cap,,0,0,0,,{\k24}DAYS {\k24}INTO {\k5}THE {\k78}TREK, {\k10}ONE
+Dialogue: 0,0:00:44.18,0:00:45.36,Cap,,0,0,0,,{\k12}OF {\k14}THE {\k78}HIKERS, {\k14}YURI
+Dialogue: 0,0:00:45.36,0:00:46.90,Cap,,0,0,0,,{\k72}YUDIN, {\k10}TURNED {\k60}BACK. {\k12}HIS
+Dialogue: 0,0:00:46.90,0:00:48.16,Cap,,0,0,0,,{\k34}LEG {\k18}WAS {\k66}ACHING. {\k8}HE {\k32}NEVER
+Dialogue: 0,0:00:48.16,0:00:49.84,Cap,,0,0,0,,{\k88}UNDERSTOOD {\k36}HOW {\k44}LUCKY
+Dialogue: 0,0:00:49.84,0:00:51.18,Cap,,0,0,0,,{\k20}THAT {\k5}DECISION {\k100}WAS. {\k14}HE
+Dialogue: 0,0:00:51.18,0:00:51.90,Cap,,0,0,0,,{\k18}WOULD {\k36}BECOME {\k18}THE {\k38}ONLY
+Dialogue: 0,0:00:51.90,0:00:53.40,Cap,,0,0,0,,{\k76}MEMBER {\k20}OF {\k10}THE {\k24}GROUP {\k20}TO
+Dialogue: 0,0:00:53.40,0:00:55.18,Cap,,0,0,0,,{\k82}SURVIVE. {\k5}YEARS {\k80}LATER, {\k16}HE
+Dialogue: 0,0:00:55.18,0:00:56.00,Cap,,0,0,0,,{\k16}WOULD {\k22}SAY {\k14}THE {\k30}OTHERS
+Dialogue: 0,0:00:56.00,0:00:56.90,Cap,,0,0,0,,{\k16}WERE {\k5}THE {\k74}STRONGEST
+Dialogue: 0,0:00:56.90,0:00:58.36,Cap,,0,0,0,,{\k40}PEOPLE {\k18}HE {\k36}EVER {\k52}KNEW {\k15}—
+Dialogue: 0,0:00:58.36,0:00:59.34,Cap,,0,0,0,,{\k5}AND {\k22}THAT {\k12}HE {\k36}STILL {\k28}COULD
+Dialogue: 0,0:00:59.34,0:01:00.58,Cap,,0,0,0,,{\k22}NOT {\k48}BELIEVE {\k16}THE {\k38}MOUNTAIN
+Dialogue: 0,0:01:00.58,0:01:01.58,Cap,,0,0,0,,{\k24}HAD {\k24}TAKEN {\k20}THEM {\k32}SO
+Dialogue: 0,0:01:01.58,0:01:02.96,Cap,,0,0,0,,{\k72}EASILY. {\k10}ON {\k14}THE {\k30}FIRST {\k12}OF
+Dialogue: 0,0:01:02.96,0:01:03.88,Cap,,0,0,0,,{\k60}FEBRUARY, {\k32}THE {\k28}NINE
+Dialogue: 0,0:01:03.88,0:01:05.32,Cap,,0,0,0,,{\k68}REMAINING {\k44}HIKERS {\k32}PITCHED
+Dialogue: 0,0:01:05.32,0:01:06.18,Cap,,0,0,0,,{\k22}THEIR {\k28}TENT {\k18}ON {\k18}THE
+Dialogue: 0,0:01:06.18,0:01:07.52,Cap,,0,0,0,,{\k30}EASTERN {\k46}SLOPE {\k22}OF {\k36}KHOLAT
+Dialogue: 0,0:01:07.52,0:01:08.68,Cap,,0,0,0,,{\k36}SYAKHL. {\k22}A {\k58}PHOTOGRAPH
+Dialogue: 0,0:01:08.68,0:01:09.58,Cap,,0,0,0,,{\k22}FROM {\k18}THAT {\k50}AFTERNOON
+Dialogue: 0,0:01:09.58,0:01:10.82,Cap,,0,0,0,,{\k36}SHOWS {\k16}THEM {\k56}SMILING {\k16}IN
+Dialogue: 0,0:01:10.82,0:01:12.08,Cap,,0,0,0,,{\k10}THE {\k64}SNOW, {\k20}CARVING {\k16}A {\k36}FLAT
+Dialogue: 0,0:01:12.08,0:01:13.48,Cap,,0,0,0,,{\k56}LEDGE {\k18}INTO {\k20}THE {\k46}HILLSIDE
+Dialogue: 0,0:01:13.48,0:01:14.46,Cap,,0,0,0,,{\k14}SO {\k20}THE {\k22}TENT {\k16}WOULD {\k26}SIT
+Dialogue: 0,0:01:14.46,0:01:15.66,Cap,,0,0,0,,{\k42}LEVEL. {\k18}IT {\k12}IS {\k12}THE {\k36}LAST
+Dialogue: 0,0:01:15.66,0:01:17.14,Cap,,0,0,0,,{\k36}PICTURE {\k22}OF {\k12}THEM {\k78}ALIVE.
+Dialogue: 0,0:01:17.14,0:01:18.18,Cap,,0,0,0,,{\k14}THAT {\k46}NIGHT, {\k44}SOMETHING
+Dialogue: 0,0:01:18.18,0:01:19.97,Cap,,0,0,0,,{\k34}WENT {\k60}TERRIBLY {\k40}WRONG.
