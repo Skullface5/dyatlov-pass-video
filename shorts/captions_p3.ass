@@ -1,0 +1,96 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans Mono,62,&H00D2E6EF,&H00554F45,&H00151210,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.23,Cap,,0,0,0,,{\k16}THAT {\k64}NIGHT, {\k28}SOMETHING
+Dialogue: 0,0:00:01.23,0:00:02.85,Cap,,0,0,0,,{\k34}WENT {\k54}TERRIBLY {\k92}WRONG.
+Dialogue: 0,0:00:02.85,0:00:04.45,Cap,,0,0,0,,{\k28}CHAPTER {\k66}3. {\k12}THE {\k32}ESCAPE.
+Dialogue: 0,0:00:04.45,0:00:06.01,Cap,,0,0,0,,{\k60}SOMETIME {\k32}AFTER {\k64}MIDNIGHT,
+Dialogue: 0,0:00:06.01,0:00:07.05,Cap,,0,0,0,,{\k6}THE {\k34}HIKERS {\k48}SLASHED {\k16}THE
+Dialogue: 0,0:00:07.05,0:00:07.89,Cap,,0,0,0,,{\k22}TENT {\k24}OPEN {\k20}FROM {\k18}THE
+Dialogue: 0,0:00:07.89,0:00:09.41,Cap,,0,0,0,,{\k5}INSIDE {\k74}AND {\k40}FLED {\k24}DOWN {\k14}THE
+Dialogue: 0,0:00:09.41,0:00:10.47,Cap,,0,0,0,,{\k42}SLOPE, {\k24}TOWARD {\k22}THE {\k18}EDGE
+Dialogue: 0,0:00:10.47,0:00:11.37,Cap,,0,0,0,,{\k10}OF {\k8}THE {\k66}FOREST, {\k6}A
+Dialogue: 0,0:00:11.37,0:00:12.35,Cap,,0,0,0,,{\k46}KILOMETRE {\k20}AND {\k10}A {\k22}HALF
+Dialogue: 0,0:00:12.35,0:00:13.67,Cap,,0,0,0,,{\k56}AWAY. {\k8}THEY {\k18}DID {\k22}NOT {\k28}STOP
+Dialogue: 0,0:00:13.67,0:00:14.61,Cap,,0,0,0,,{\k14}FOR {\k14}THEIR {\k62}BOOTS. {\k5}THEY
+Dialogue: 0,0:00:14.61,0:00:15.63,Cap,,0,0,0,,{\k16}DID {\k28}NOT {\k28}STOP {\k16}FOR {\k14}THEIR
+Dialogue: 0,0:00:15.63,0:00:17.13,Cap,,0,0,0,,{\k70}COATS. {\k16}ONE {\k26}MAN {\k22}LEFT {\k16}HIS
+Dialogue: 0,0:00:17.13,0:00:18.37,Cap,,0,0,0,,{\k38}CAMERA {\k56}BEHIND, {\k30}STILL
+Dialogue: 0,0:00:18.37,0:00:19.69,Cap,,0,0,0,,{\k36}HANGING {\k24}BY {\k14}ITS {\k58}STRAP.
+Dialogue: 0,0:00:19.69,0:00:20.81,Cap,,0,0,0,,{\k18}THINK {\k18}ABOUT {\k14}HOW {\k62}STRANGE
+Dialogue: 0,0:00:20.81,0:00:21.87,Cap,,0,0,0,,{\k22}THAT {\k24}IS. {\k60}TRAINED
+Dialogue: 0,0:00:21.87,0:00:23.17,Cap,,0,0,0,,{\k54}MOUNTAINEERS {\k18}DO {\k34}NOT {\k24}RUN
+Dialogue: 0,0:00:23.17,0:00:24.45,Cap,,0,0,0,,{\k22}FROM {\k44}WARMTH {\k24}INTO {\k38}MINUS
+Dialogue: 0,0:00:24.45,0:00:25.77,Cap,,0,0,0,,{\k36}THIRTY {\k74}DEGREES. {\k22}NOT
+Dialogue: 0,0:00:25.77,0:00:26.61,Cap,,0,0,0,,{\k22}UNLESS {\k14}THEY {\k30}BELIEVE {\k18}THAT
+Dialogue: 0,0:00:26.61,0:00:27.99,Cap,,0,0,0,,{\k34}STAYING {\k50}INSIDE {\k20}IS {\k34}FAR
+Dialogue: 0,0:00:27.99,0:00:29.43,Cap,,0,0,0,,{\k52}WORSE. {\k58}NOBODY {\k34}CAME
+Dialogue: 0,0:00:29.43,0:00:30.83,Cap,,0,0,0,,{\k30}LOOKING {\k26}FOR {\k22}A {\k5}WEEK. {\k62}THE
+Dialogue: 0,0:00:30.83,0:00:31.75,Cap,,0,0,0,,{\k16}GROUP {\k18}HAD {\k38}PROMISED {\k20}TO
+Dialogue: 0,0:00:31.75,0:00:32.65,Cap,,0,0,0,,{\k16}SEND {\k14}A {\k32}MESSAGE {\k18}BY {\k10}THE
+Dialogue: 0,0:00:32.65,0:00:33.27,Cap,,0,0,0,,{\k46}TWENTIETH {\k10}OF {\k66}FEBRUARY.
+Dialogue: 0,0:00:33.27,0:00:35.03,Cap,,0,0,0,,{\k84}WHEN {\k18}NONE {\k74}ARRIVED,
+Dialogue: 0,0:00:35.03,0:00:36.03,Cap,,0,0,0,,{\k28}WORRIED {\k52}FAMILIES {\k20}AND
+Dialogue: 0,0:00:36.03,0:00:37.07,Cap,,0,0,0,,{\k26}CLUB {\k32}MEMBERS {\k34}RAISED {\k12}THE
+Dialogue: 0,0:00:37.07,0:00:38.15,Cap,,0,0,0,,{\k5}ALARM, {\k72}AND {\k16}A {\k20}SEARCH
+Dialogue: 0,0:00:38.15,0:00:39.17,Cap,,0,0,0,,{\k30}PARTY {\k22}SET {\k20}OUT {\k18}INTO {\k12}THE
+Dialogue: 0,0:00:39.17,0:00:40.63,Cap,,0,0,0,,{\k14}SNOW. {\k54}THE {\k30}FIRST {\k48}RESCUERS
+Dialogue: 0,0:00:40.63,0:00:41.45,Cap,,0,0,0,,{\k20}INTO {\k24}THE {\k20}PASS {\k18}WERE
+Dialogue: 0,0:00:41.45,0:00:42.65,Cap,,0,0,0,,{\k40}STUDENTS {\k80}THEMSELVES {\k15}—
+Dialogue: 0,0:00:42.65,0:00:43.61,Cap,,0,0,0,,{\k40}FRIENDS {\k14}OF {\k10}THE {\k32}MISSING,
+Dialogue: 0,0:00:43.61,0:00:44.91,Cap,,0,0,0,,{\k32}LED {\k18}BY {\k54}INSTRUCTORS {\k26}WHO
+Dialogue: 0,0:00:44.91,0:00:45.61,Cap,,0,0,0,,{\k18}KNEW {\k26}THE {\k5}ROUTE {\k22}BY {\k90}HEART.
+Dialogue: 0,0:00:45.61,0:00:47.21,Cap,,0,0,0,,{\k74}WHEN {\k42}SEARCHERS {\k44}FINALLY
+Dialogue: 0,0:00:47.21,0:00:48.19,Cap,,0,0,0,,{\k30}REACHED {\k14}THE {\k46}TENT, {\k8}THEY
+Dialogue: 0,0:00:48.19,0:00:49.35,Cap,,0,0,0,,{\k24}FOUND {\k12}IT {\k58}COLLAPSED {\k22}AND
+Dialogue: 0,0:00:49.35,0:00:51.19,Cap,,0,0,0,,{\k36}HALF {\k64}BURIED. {\k84}INSIDE,
+Dialogue: 0,0:00:51.19,0:00:52.15,Cap,,0,0,0,,{\k18}BOOTS {\k20}AND {\k42}CLOTHING {\k16}WERE
+Dialogue: 0,0:00:52.15,0:00:53.49,Cap,,0,0,0,,{\k30}NEATLY {\k84}ARRANGED. {\k20}FOOD
+Dialogue: 0,0:00:53.49,0:00:54.41,Cap,,0,0,0,,{\k18}WAS {\k32}SLICED {\k20}UP {\k12}ON {\k10}A
+Dialogue: 0,0:00:54.41,0:00:55.29,Cap,,0,0,0,,{\k52}PLATE, {\k10}READY {\k16}TO {\k10}BE
+Dialogue: 0,0:00:55.29,0:00:56.07,Cap,,0,0,0,,{\k60}EATEN. {\k18}WHATEVER
+Dialogue: 0,0:00:56.07,0:00:57.49,Cap,,0,0,0,,{\k74}HAPPENED, {\k10}IT {\k34}HAPPENED {\k24}IN
+Dialogue: 0,0:00:57.49,0:00:58.83,Cap,,0,0,0,,{\k16}AN {\k80}INSTANT. {\k12}SOME {\k14}OF {\k12}THE
+Dialogue: 0,0:00:58.83,0:01:00.27,Cap,,0,0,0,,{\k26}HIKERS {\k26}KEPT {\k84}DIARIES. {\k8}IN
+Dialogue: 0,0:01:00.27,0:01:01.47,Cap,,0,0,0,,{\k10}THE {\k32}FINAL {\k68}ENTRIES {\k10}THERE
+Dialogue: 0,0:01:01.47,0:01:03.41,Cap,,0,0,0,,{\k14}IS {\k18}NO {\k80}FEAR, {\k12}NO {\k64}WARNING {\k15}—
+Dialogue: 0,0:01:03.41,0:01:04.45,Cap,,0,0,0,,{\k18}ONLY {\k14}THE {\k60}WEATHER, {\k12}THE
+Dialogue: 0,0:01:04.45,0:01:05.73,Cap,,0,0,0,,{\k52}ROUTE, {\k6}AND {\k10}A {\k34}DRY {\k26}JOKE
+Dialogue: 0,0:01:05.73,0:01:07.07,Cap,,0,0,0,,{\k26}ABOUT {\k16}THE {\k64}COLD. {\k8}AT {\k20}THE
+Dialogue: 0,0:01:07.07,0:01:08.13,Cap,,0,0,0,,{\k66}TREELINE, {\k14}TWO {\k14}OF {\k12}THE
+Dialogue: 0,0:01:08.13,0:01:09.65,Cap,,0,0,0,,{\k62}HIKERS {\k5}— {\k26}YURI {\k64}DOROSHENKO
+Dialogue: 0,0:01:09.65,0:01:10.83,Cap,,0,0,0,,{\k30}AND {\k34}YURI {\k54}KRIVONISHCHENKO
+Dialogue: 0,0:01:10.83,0:01:12.13,Cap,,0,0,0,,{\k54}— {\k28}MANAGED {\k14}TO {\k20}BUILD {\k14}A
+Dialogue: 0,0:01:12.13,0:01:13.35,Cap,,0,0,0,,{\k34}SMALL {\k40}FIRE {\k30}BENEATH {\k18}A
+Dialogue: 0,0:01:13.35,0:01:14.59,Cap,,0,0,0,,{\k20}CEDAR {\k74}TREE. {\k30}RESCUERS
+Dialogue: 0,0:01:14.59,0:01:15.53,Cap,,0,0,0,,{\k28}FOUND {\k16}THEM {\k26}THERE, {\k24}IN
+Dialogue: 0,0:01:15.53,0:01:16.94,Cap,,0,0,0,,{\k14}THEIR {\k86}UNDERWEAR. {\k20}ONE {\k22}HAD
+Dialogue: 0,0:01:16.94,0:01:18.16,Cap,,0,0,0,,{\k40}BURNS {\k16}ON {\k10}HIS {\k32}BODY, {\k24}AND
+Dialogue: 0,0:01:18.16,0:01:19.14,Cap,,0,0,0,,{\k14}HAD {\k20}BITTEN {\k30}OFF {\k24}PART {\k10}OF
+Dialogue: 0,0:01:19.14,0:01:20.52,Cap,,0,0,0,,{\k14}HIS {\k14}OWN {\k78}HAND. {\k20}THESE {\k12}ARE
+Dialogue: 0,0:01:20.52,0:01:21.52,Cap,,0,0,0,,{\k14}THE {\k24}MARKS {\k14}OF {\k12}THE {\k36}FINAL
+Dialogue: 0,0:01:21.52,0:01:22.98,Cap,,0,0,0,,{\k38}STAGE {\k18}OF {\k84}HYPOTHERMIA,
+Dialogue: 0,0:01:22.98,0:01:23.94,Cap,,0,0,0,,{\k5}WHEN {\k12}A {\k44}FREEZING {\k36}BODY
+Dialogue: 0,0:01:23.94,0:01:24.88,Cap,,0,0,0,,{\k32}BEGINS {\k18}TO {\k28}TURN {\k16}ON
+Dialogue: 0,0:01:24.88,0:01:26.52,Cap,,0,0,0,,{\k74}ITSELF. {\k40}DYATLOV {\k26}AND {\k24}TWO
+Dialogue: 0,0:01:26.52,0:01:27.66,Cap,,0,0,0,,{\k70}OTHERS, {\k44}ZINAIDA
+Dialogue: 0,0:01:27.66,0:01:28.92,Cap,,0,0,0,,{\k68}KOLMOGOROVA {\k22}AND {\k36}RUSTEM
+Dialogue: 0,0:01:28.92,0:01:30.10,Cap,,0,0,0,,{\k80}SLOBODIN, {\k8}WERE {\k30}FOUND
+Dialogue: 0,0:01:30.10,0:01:31.32,Cap,,0,0,0,,{\k36}BETWEEN {\k18}THE {\k32}FIRE {\k22}AND {\k14}THE
+Dialogue: 0,0:01:31.32,0:01:32.50,Cap,,0,0,0,,{\k48}TENT. {\k10}THEY {\k12}HAD {\k32}TRIED {\k16}TO
+Dialogue: 0,0:01:32.50,0:01:33.88,Cap,,0,0,0,,{\k22}WALK {\k62}BACK. {\k14}THEIR {\k40}BODIES
+Dialogue: 0,0:01:33.88,0:01:34.92,Cap,,0,0,0,,{\k34}MARKED {\k14}THE {\k30}TRAIL {\k26}LIKE
+Dialogue: 0,0:01:34.92,0:01:36.56,Cap,,0,0,0,,{\k106}BREADCRUMBS. {\k28}FIVE {\k14}OF {\k16}THE
+Dialogue: 0,0:01:36.56,0:01:37.88,Cap,,0,0,0,,{\k22}NINE {\k16}WERE {\k42}ACCOUNTED {\k52}FOR.
+Dialogue: 0,0:01:37.88,0:01:38.96,Cap,,0,0,0,,{\k10}BUT {\k12}THE {\k28}OTHER {\k32}FOUR {\k26}WERE
+Dialogue: 0,0:01:38.96,0:01:39.55,Cap,,0,0,0,,{\k32}STILL {\k88}MISSING.

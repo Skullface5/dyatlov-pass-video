@@ -1,0 +1,106 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans Mono,62,&H00D2E6EF,&H00554F45,&H00151210,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.16,0:00:01.02,Cap,,0,0,0,,{\k8}FOR {\k14}THE {\k22}NEXT {\k42}SIXTY
+Dialogue: 0,0:00:01.02,0:00:02.70,Cap,,0,0,0,,{\k66}YEARS, {\k14}THE {\k42}MYSTERY {\k46}ONLY
+Dialogue: 0,0:00:02.70,0:00:04.66,Cap,,0,0,0,,{\k88}GREW. {\k22}CHAPTER {\k72}5. {\k14}WHAT
+Dialogue: 0,0:00:04.66,0:00:05.64,Cap,,0,0,0,,{\k46}REALLY {\k52}HAPPENED.
+Dialogue: 0,0:00:05.64,0:00:07.10,Cap,,0,0,0,,{\k84}AVALANCHE? {\k12}THE {\k32}SLOPE {\k18}WAS
+Dialogue: 0,0:00:07.10,0:00:08.38,Cap,,0,0,0,,{\k20}TOO {\k64}GENTLE, {\k18}THE {\k26}DOUBTERS
+Dialogue: 0,0:00:08.38,0:00:09.42,Cap,,0,0,0,,{\k52}SAID. {\k8}AND {\k12}THERE {\k10}WERE {\k22}NO
+Dialogue: 0,0:00:09.42,0:00:11.08,Cap,,0,0,0,,{\k38}SIGNS {\k16}OF {\k10}A {\k18}BIG {\k92}SLIDE.
+Dialogue: 0,0:00:11.08,0:00:13.20,Cap,,0,0,0,,{\k92}UFOS. {\k38}SECRET {\k72}WEAPONS. {\k10}A
+Dialogue: 0,0:00:13.20,0:00:14.80,Cap,,0,0,0,,{\k42}FAILED {\k52}MILITARY {\k66}TEST.
+Dialogue: 0,0:00:14.80,0:00:16.62,Cap,,0,0,0,,{\k16}THE {\k110}KGB. {\k24}SOME {\k32}EVEN
+Dialogue: 0,0:00:16.62,0:00:17.96,Cap,,0,0,0,,{\k32}BLAMED {\k22}A {\k30}YETI. {\k50}EVERY
+Dialogue: 0,0:00:17.96,0:00:19.19,Cap,,0,0,0,,{\k52}DECADE {\k36}ADDED {\k17}A {\k18}NEW
+Dialogue: 0,0:00:19.19,0:00:20.47,Cap,,0,0,0,,{\k62}THEORY, {\k10}AND {\k26}NONE {\k5}OF {\k30}THEM
+Dialogue: 0,0:00:20.47,0:00:22.13,Cap,,0,0,0,,{\k42}QUITE {\k22}FIT {\k18}THE {\k84}EVIDENCE.
+Dialogue: 0,0:00:22.13,0:00:23.55,Cap,,0,0,0,,{\k40}THEN {\k18}THE {\k32}CASE {\k20}CAME {\k32}BACK
+Dialogue: 0,0:00:23.55,0:00:24.97,Cap,,0,0,0,,{\k16}TO {\k62}LIFE. {\k10}IN {\k54}TWENTY
+Dialogue: 0,0:00:24.97,0:00:25.81,Cap,,0,0,0,,{\k54}NINETEEN, {\k30}RUSSIA
+Dialogue: 0,0:00:25.81,0:00:26.45,Cap,,0,0,0,,{\k58}REOPENED {\k20}THE
+Dialogue: 0,0:00:26.45,0:00:28.12,Cap,,0,0,0,,{\k112}INVESTIGATION. {\k10}IN {\k45}TWENTY
+Dialogue: 0,0:00:28.12,0:00:29.15,Cap,,0,0,0,,{\k45}TWENTY, {\k58}PROSECUTORS
+Dialogue: 0,0:00:29.15,0:00:30.13,Cap,,0,0,0,,{\k48}CONCLUDED {\k24}THE {\k26}DEATHS
+Dialogue: 0,0:00:30.13,0:00:31.03,Cap,,0,0,0,,{\k16}WERE {\k34}CAUSED {\k22}BY {\k18}AN
+Dialogue: 0,0:00:31.03,0:00:32.29,Cap,,0,0,0,,{\k58}AVALANCHE {\k5}— {\k32}AND {\k36}CLOSED
+Dialogue: 0,0:00:32.29,0:00:33.63,Cap,,0,0,0,,{\k5}THE {\k50}FILE {\k64}AGAIN. {\k20}TWO
+Dialogue: 0,0:00:33.63,0:00:34.91,Cap,,0,0,0,,{\k62}SCIENTISTS {\k28}WENT {\k38}FURTHER
+Dialogue: 0,0:00:34.91,0:00:36.05,Cap,,0,0,0,,{\k68}STILL. {\k10}IN {\k36}TWENTY
+Dialogue: 0,0:00:36.05,0:00:37.31,Cap,,0,0,0,,{\k72}TWENTY-ONE, {\k54}ALEXANDER
+Dialogue: 0,0:00:37.31,0:00:38.73,Cap,,0,0,0,,{\k44}PUZRIN {\k26}AND {\k44}JOHAN {\k28}GAUME
+Dialogue: 0,0:00:38.73,0:00:40.09,Cap,,0,0,0,,{\k58}REBUILT {\k22}THE {\k8}SLOPE {\k48}USING
+Dialogue: 0,0:00:40.09,0:00:41.61,Cap,,0,0,0,,{\k54}REAL {\k72}PHYSICS. {\k26}THEIR
+Dialogue: 0,0:00:41.61,0:00:42.91,Cap,,0,0,0,,{\k40}ANSWER {\k28}WAS {\k16}A {\k46}SLAB
+Dialogue: 0,0:00:42.91,0:00:44.21,Cap,,0,0,0,,{\k70}AVALANCHE {\k5}— {\k22}A {\k38}HEAVY
+Dialogue: 0,0:00:44.21,0:00:45.43,Cap,,0,0,0,,{\k30}BLOCK {\k22}OF {\k70}WIND-PACKED
+Dialogue: 0,0:00:45.43,0:00:47.09,Cap,,0,0,0,,{\k12}SNOW, {\k90}SLOWLY {\k30}BUILT {\k20}UP {\k14}ON
+Dialogue: 0,0:00:47.09,0:00:48.05,Cap,,0,0,0,,{\k12}THE {\k40}HILLSIDE {\k24}ABOVE {\k20}THE
+Dialogue: 0,0:00:48.05,0:00:49.35,Cap,,0,0,0,,{\k40}TENT. {\k24}AND {\k10}THE {\k56}TRIGGER?
+Dialogue: 0,0:00:49.35,0:00:50.91,Cap,,0,0,0,,{\k16}THE {\k38}HIKERS {\k102}THEMSELVES.
+Dialogue: 0,0:00:50.91,0:00:51.85,Cap,,0,0,0,,{\k8}THE {\k30}FLAT {\k42}LEDGE {\k14}THEY
+Dialogue: 0,0:00:51.85,0:00:53.05,Cap,,0,0,0,,{\k38}CARVED {\k20}INTO {\k22}THE {\k20}SLOPE {\k20}TO
+Dialogue: 0,0:00:53.05,0:00:54.11,Cap,,0,0,0,,{\k28}SLEEP {\k22}ON {\k20}HAD {\k36}WEAKENED
+Dialogue: 0,0:00:54.11,0:00:55.05,Cap,,0,0,0,,{\k22}THE {\k24}SNOW {\k28}ABOVE {\k20}THEIR
+Dialogue: 0,0:00:55.05,0:00:56.69,Cap,,0,0,0,,{\k74}HEADS. {\k14}HOURS {\k68}LATER, {\k8}THE
+Dialogue: 0,0:00:56.69,0:00:58.15,Cap,,0,0,0,,{\k38}SLAB {\k34}BROKE {\k62}LOOSE. {\k12}IT
+Dialogue: 0,0:00:58.15,0:00:59.17,Cap,,0,0,0,,{\k36}STRUCK {\k22}THEM {\k12}AS {\k14}THEY {\k18}LAY
+Dialogue: 0,0:00:59.17,0:01:00.65,Cap,,0,0,0,,{\k70}INSIDE {\k5}— {\k48}FAST, {\k30}AND
+Dialogue: 0,0:01:00.65,0:01:02.05,Cap,,0,0,0,,{\k38}HEAVY. {\k44}THAT {\k42}EXPLAINS {\k16}THE
+Dialogue: 0,0:01:02.05,0:01:03.29,Cap,,0,0,0,,{\k5}CRUSHED {\k88}CHESTS {\k16}AND {\k20}THE
+Dialogue: 0,0:01:03.29,0:01:04.37,Cap,,0,0,0,,{\k26}SHATTERED {\k42}SKULL {\k40}WITHOUT
+Dialogue: 0,0:01:04.37,0:01:05.61,Cap,,0,0,0,,{\k32}LEAVING {\k30}OUTER {\k62}WOUNDS.
+Dialogue: 0,0:01:05.61,0:01:07.13,Cap,,0,0,0,,{\k14}THE {\k36}SNOW {\k64}ITSELF {\k24}WAS {\k14}THE
+Dialogue: 0,0:01:07.13,0:01:08.95,Cap,,0,0,0,,{\k60}WEAPON. {\k14}TWO {\k26}YEARS {\k82}LATER,
+Dialogue: 0,0:01:08.95,0:01:09.71,Cap,,0,0,0,,{\k22}FOLLOW-UP {\k54}EXPEDITIONS
+Dialogue: 0,0:01:09.71,0:01:10.71,Cap,,0,0,0,,{\k42}RETURNED {\k22}TO {\k18}THE {\k18}SLOPE
+Dialogue: 0,0:01:10.71,0:01:12.11,Cap,,0,0,0,,{\k22}WITH {\k36}MODERN {\k78}EQUIPMENT.
+Dialogue: 0,0:01:12.11,0:01:12.89,Cap,,0,0,0,,{\k5}THEY {\k26}FOUND {\k34}SIGNS {\k16}OF
+Dialogue: 0,0:01:12.89,0:01:14.07,Cap,,0,0,0,,{\k52}AVALANCHES {\k24}IN {\k42}SEVERAL
+Dialogue: 0,0:01:14.07,0:01:15.65,Cap,,0,0,0,,{\k74}PLACES {\k12}— {\k32}QUIET {\k40}PROOF
+Dialogue: 0,0:01:15.65,0:01:16.85,Cap,,0,0,0,,{\k16}THAT {\k18}THE {\k26}PASS {\k20}WAS {\k40}NEVER
+Dialogue: 0,0:01:16.85,0:01:18.01,Cap,,0,0,0,,{\k22}AS {\k28}SAFE {\k16}AS {\k10}IT {\k8}HAD {\k32}ALWAYS
+Dialogue: 0,0:01:18.01,0:01:19.59,Cap,,0,0,0,,{\k66}SEEMED. {\k6}THE {\k86}SURVIVORS,
+Dialogue: 0,0:01:19.59,0:01:21.03,Cap,,0,0,0,,{\k50}ALIVE {\k24}BUT {\k54}PANICKING {\k16}IN
+Dialogue: 0,0:01:21.03,0:01:22.21,Cap,,0,0,0,,{\k10}THE {\k54}DARK, {\k16}CUT {\k22}THEIR {\k16}WAY
+Dialogue: 0,0:01:22.21,0:01:23.37,Cap,,0,0,0,,{\k26}OUT {\k16}AND {\k38}RAN {\k18}FROM {\k18}A
+Dialogue: 0,0:01:23.37,0:01:24.27,Cap,,0,0,0,,{\k20}THREAT {\k18}THEY {\k16}COULD {\k36}NEVER
+Dialogue: 0,0:01:24.27,0:01:25.61,Cap,,0,0,0,,{\k28}SEE {\k58}COMING. {\k8}IT {\k40}EXPLAINS
+Dialogue: 0,0:01:25.61,0:01:26.67,Cap,,0,0,0,,{\k16}THE {\k30}MISSING {\k38}EYES {\k22}AND
+Dialogue: 0,0:01:26.67,0:01:27.77,Cap,,0,0,0,,{\k40}TONGUE {\k5}TOO. {\k70}NOT
+Dialogue: 0,0:01:27.77,0:01:29.35,Cap,,0,0,0,,{\k100}MONSTERS. {\k26}WEEKS {\k14}IN {\k18}A
+Dialogue: 0,0:01:29.35,0:01:30.53,Cap,,0,0,0,,{\k24}STREAM, {\k40}AND {\k54}SCAVENGING
+Dialogue: 0,0:01:30.53,0:01:31.55,Cap,,0,0,0,,{\k82}ANIMALS. {\k10}AND {\k10}THE
+Dialogue: 0,0:01:31.55,0:01:32.89,Cap,,0,0,0,,{\k90}RADIATION? {\k14}TWO {\k30}YEARS
+Dialogue: 0,0:01:32.89,0:01:34.03,Cap,,0,0,0,,{\k64}EARLIER, {\k6}A {\k44}NUCLEAR
+Dialogue: 0,0:01:34.03,0:01:35.01,Cap,,0,0,0,,{\k40}ACCIDENT {\k24}AT {\k8}A {\k26}PLACE
+Dialogue: 0,0:01:35.01,0:01:36.01,Cap,,0,0,0,,{\k26}CALLED {\k54}KYSHTYM {\k20}HAD
+Dialogue: 0,0:01:36.01,0:01:37.19,Cap,,0,0,0,,{\k40}SPREAD {\k48}FALLOUT {\k30}ACROSS
+Dialogue: 0,0:01:37.19,0:01:38.37,Cap,,0,0,0,,{\k20}THE {\k62}REGION. {\k12}ONE {\k10}OF {\k14}THE
+Dialogue: 0,0:01:38.37,0:01:39.63,Cap,,0,0,0,,{\k26}HIKERS {\k20}HAD {\k26}LIVED {\k54}INSIDE
+Dialogue: 0,0:01:39.63,0:01:41.13,Cap,,0,0,0,,{\k20}THE {\k46}CONTAMINATED {\k96}ZONE.
+Dialogue: 0,0:01:41.13,0:01:42.11,Cap,,0,0,0,,{\k20}ANOTHER {\k28}HAD {\k22}HELPED {\k28}CLEAN
+Dialogue: 0,0:01:42.11,0:01:43.61,Cap,,0,0,0,,{\k12}IT {\k48}UP. {\k24}SO {\k20}THE {\k46}DYATLOV
+Dialogue: 0,0:01:43.61,0:01:44.99,Cap,,0,0,0,,{\k34}PASS {\k34}MYSTERY {\k38}MAY {\k22}HAVE {\k10}A
+Dialogue: 0,0:01:44.99,0:01:46.55,Cap,,0,0,0,,{\k32}SIMPLE {\k34}ANSWER {\k28}AFTER {\k72}ALL.
+Dialogue: 0,0:01:46.55,0:01:47.83,Cap,,0,0,0,,{\k12}NOT {\k14}A {\k74}MONSTER. {\k12}NOT {\k16}A
+Dialogue: 0,0:01:47.83,0:01:49.49,Cap,,0,0,0,,{\k56}WEAPON. {\k22}JUST {\k50}SNOW, {\k38}AND
+Dialogue: 0,0:01:49.49,0:01:51.11,Cap,,0,0,0,,{\k36}WIND, {\k36}AND {\k32}ONE {\k58}ORDINARY
+Dialogue: 0,0:01:51.11,0:01:52.95,Cap,,0,0,0,,{\k48}CHOICE {\k28}MADE {\k18}FOR {\k90}COMFORT
+Dialogue: 0,0:01:52.95,0:01:53.95,Cap,,0,0,0,,{\k5}— {\k5}A {\k30}LEDGE {\k28}CUT {\k22}INTO {\k20}A
+Dialogue: 0,0:01:53.95,0:01:55.39,Cap,,0,0,0,,{\k82}HILLSIDE. {\k22}NINE {\k40}PEOPLE
+Dialogue: 0,0:01:55.39,0:01:56.43,Cap,,0,0,0,,{\k42}CLIMBED {\k12}A {\k28}MOUNTAIN {\k22}TO
+Dialogue: 0,0:01:56.43,0:01:57.35,Cap,,0,0,0,,{\k40}PROVE {\k24}WHAT {\k14}THEY {\k14}COULD
+Dialogue: 0,0:01:57.35,0:01:59.01,Cap,,0,0,0,,{\k5}SURVIVE. {\k90}IN {\k14}THE {\k52}END, {\k10}THE
+Dialogue: 0,0:01:59.01,0:02:00.60,Cap,,0,0,0,,{\k38}MOUNTAIN {\k32}CAME {\k16}TO {\k28}THEM.

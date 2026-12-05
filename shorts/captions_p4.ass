@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans Mono,62,&H00D2E6EF,&H00554F45,&H00151210,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.13,0:00:01.09,Cap,,0,0,0,,{\k28}FIVE {\k14}OF {\k16}THE {\k22}NINE {\k16}WERE
+Dialogue: 0,0:00:01.09,0:00:02.25,Cap,,0,0,0,,{\k42}ACCOUNTED {\k52}FOR. {\k10}BUT {\k12}THE
+Dialogue: 0,0:00:02.25,0:00:03.43,Cap,,0,0,0,,{\k28}OTHER {\k32}FOUR {\k26}WERE {\k32}STILL
+Dialogue: 0,0:00:03.43,0:00:05.33,Cap,,0,0,0,,{\k40}MISSING. {\k62}CHAPTER {\k74}4. {\k14}THE
+Dialogue: 0,0:00:05.33,0:00:06.63,Cap,,0,0,0,,{\k80}RAVINE. {\k12}WHEN {\k12}THE {\k26}SNOW
+Dialogue: 0,0:00:06.63,0:00:08.13,Cap,,0,0,0,,{\k28}BEGAN {\k22}TO {\k22}MELT {\k20}IN {\k52}MAY, {\k6}A
+Dialogue: 0,0:00:08.13,0:00:09.17,Cap,,0,0,0,,{\k36}SEARCH {\k24}TEAM {\k44}FINALLY
+Dialogue: 0,0:00:09.17,0:00:10.53,Cap,,0,0,0,,{\k38}FOUND {\k42}THEM, {\k24}LYING {\k14}IN {\k18}A
+Dialogue: 0,0:00:10.53,0:00:11.63,Cap,,0,0,0,,{\k70}RAVINE, {\k16}BURIED {\k24}UNDER
+Dialogue: 0,0:00:11.63,0:00:12.87,Cap,,0,0,0,,{\k44}SEVERAL {\k24}METRES {\k20}OF {\k36}SNOW,
+Dialogue: 0,0:00:12.87,0:00:14.53,Cap,,0,0,0,,{\k46}BESIDE {\k16}A {\k28}SMALL {\k72}STREAM.
+Dialogue: 0,0:00:14.53,0:00:15.61,Cap,,0,0,0,,{\k14}THEIR {\k42}DEATHS {\k24}DID {\k28}NOT
+Dialogue: 0,0:00:15.61,0:00:16.89,Cap,,0,0,0,,{\k26}LOOK {\k16}LIKE {\k16}THE {\k62}OTHERS.
+Dialogue: 0,0:00:16.89,0:00:17.73,Cap,,0,0,0,,{\k18}THREE {\k14}OF {\k16}THE {\k20}FOUR {\k16}HAD
+Dialogue: 0,0:00:17.73,0:00:18.59,Cap,,0,0,0,,{\k34}SUFFERED {\k52}MASSIVE
+Dialogue: 0,0:00:18.59,0:00:19.89,Cap,,0,0,0,,{\k46}INTERNAL {\k70}INJURIES {\k15}—
+Dialogue: 0,0:00:19.89,0:00:21.07,Cap,,0,0,0,,{\k26}CRUSHED {\k78}CHESTS, {\k14}A
+Dialogue: 0,0:00:21.07,0:00:22.23,Cap,,0,0,0,,{\k34}SHATTERED {\k66}SKULL {\k8}— {\k8}THE
+Dialogue: 0,0:00:22.23,0:00:23.21,Cap,,0,0,0,,{\k18}KIND {\k16}OF {\k22}BLUNT {\k34}FORCE {\k8}YOU
+Dialogue: 0,0:00:23.21,0:00:24.21,Cap,,0,0,0,,{\k12}WOULD {\k32}EXPECT {\k18}FROM {\k14}A {\k24}CAR
+Dialogue: 0,0:00:24.21,0:00:25.77,Cap,,0,0,0,,{\k68}CRASH. {\k14}AND {\k28}YET, {\k46}ALMOST
+Dialogue: 0,0:00:25.77,0:00:27.11,Cap,,0,0,0,,{\k32}NO {\k38}WOUNDS {\k14}ON {\k12}THE {\k38}OUTSIDE
+Dialogue: 0,0:00:27.11,0:00:28.17,Cap,,0,0,0,,{\k16}OF {\k10}THEIR {\k64}BODIES. {\k16}NO
+Dialogue: 0,0:00:28.17,0:00:29.13,Cap,,0,0,0,,{\k44}BRUISING {\k20}THAT {\k32}MATCHED
+Dialogue: 0,0:00:29.13,0:00:30.73,Cap,,0,0,0,,{\k10}THE {\k44}DAMAGE. {\k46}ONE {\k60}MAN,
+Dialogue: 0,0:00:30.73,0:00:31.20,Cap,,0,0,0,,{\k47}NIKOLAY
+Dialogue: 0,0:00:31.20,0:00:32.21,Cap,,0,0,0,,{\k93}THIBEAUX-BRIGNOLLE, {\k8}HAD
+Dialogue: 0,0:00:32.21,0:00:33.39,Cap,,0,0,0,,{\k14}A {\k28}SKULL {\k44}FRACTURE {\k32}SO
+Dialogue: 0,0:00:33.39,0:00:34.73,Cap,,0,0,0,,{\k50}SEVERE {\k20}THAT {\k44}BONE {\k20}HAD
+Dialogue: 0,0:00:34.73,0:00:36.17,Cap,,0,0,0,,{\k34}PRESSED {\k22}INTO {\k18}HIS {\k68}BRAIN.
+Dialogue: 0,0:00:36.17,0:00:37.03,Cap,,0,0,0,,{\k14}TWO {\k18}OF {\k14}THEM {\k14}WERE {\k26}MISSING
+Dialogue: 0,0:00:37.03,0:00:38.41,Cap,,0,0,0,,{\k18}THEIR {\k78}EYES. {\k20}ONE {\k22}WAS
+Dialogue: 0,0:00:38.41,0:00:39.51,Cap,,0,0,0,,{\k28}MISSING {\k14}HER {\k60}TONGUE. {\k8}AND
+Dialogue: 0,0:00:39.51,0:00:40.45,Cap,,0,0,0,,{\k12}THE {\k28}CASE {\k22}HELD {\k32}OTHER
+Dialogue: 0,0:00:40.45,0:00:41.99,Cap,,0,0,0,,{\k38}STRANGE {\k96}DETAILS. {\k20}TESTS
+Dialogue: 0,0:00:41.99,0:00:43.13,Cap,,0,0,0,,{\k26}FOUND {\k34}FAINT {\k36}TRACES {\k18}OF
+Dialogue: 0,0:00:43.13,0:00:44.35,Cap,,0,0,0,,{\k56}RADIATION {\k24}ON {\k18}SOME {\k14}OF {\k10}THE
+Dialogue: 0,0:00:44.35,0:00:45.67,Cap,,0,0,0,,{\k24}DEAD {\k30}HIKERS' {\k92}CLOTHING.
+Dialogue: 0,0:00:45.67,0:00:46.73,Cap,,0,0,0,,{\k36}WITNESSES {\k22}LIVING {\k48}NEARBY
+Dialogue: 0,0:00:46.73,0:00:48.03,Cap,,0,0,0,,{\k50}REPORTED {\k40}ODD {\k40}ORANGE
+Dialogue: 0,0:00:48.03,0:00:49.07,Cap,,0,0,0,,{\k32}LIGHTS {\k14}IN {\k10}THE {\k28}SKY {\k20}THAT
+Dialogue: 0,0:00:49.07,0:00:50.39,Cap,,0,0,0,,{\k32}SAME {\k48}NIGHT. {\k12}THE {\k40}SOVIET
+Dialogue: 0,0:00:50.39,0:00:51.71,Cap,,0,0,0,,{\k70}INVESTIGATORS {\k36}COULD {\k26}NOT
+Dialogue: 0,0:00:51.71,0:00:53.05,Cap,,0,0,0,,{\k40}EXPLAIN {\k38}IT. {\k16}AFTER {\k40}MONTHS
+Dialogue: 0,0:00:53.05,0:00:54.29,Cap,,0,0,0,,{\k14}OF {\k52}WORK, {\k12}THEY {\k30}ISSUED {\k16}A
+Dialogue: 0,0:00:54.29,0:00:55.61,Cap,,0,0,0,,{\k36}VERDICT {\k26}AS {\k44}VAGUE {\k16}AS {\k10}IT
+Dialogue: 0,0:00:55.61,0:00:56.77,Cap,,0,0,0,,{\k18}WAS {\k90}UNSETTLING. {\k8}THE
+Dialogue: 0,0:00:56.77,0:00:58.07,Cap,,0,0,0,,{\k60}HIKERS, {\k10}THEY {\k50}SAID, {\k10}HAD
+Dialogue: 0,0:00:58.07,0:00:59.61,Cap,,0,0,0,,{\k32}DIED {\k34}FROM {\k32}"A {\k56}COMPELLING
+Dialogue: 0,0:00:59.61,0:01:01.65,Cap,,0,0,0,,{\k66}NATURAL {\k94}FORCE." {\k6}THE {\k38}AREA
+Dialogue: 0,0:01:01.65,0:01:03.01,Cap,,0,0,0,,{\k22}WAS {\k34}SEALED {\k24}OFF {\k20}FOR {\k36}THREE
+Dialogue: 0,0:01:03.01,0:01:04.53,Cap,,0,0,0,,{\k80}YEARS. {\k8}THE {\k42}FILES {\k22}WERE
+Dialogue: 0,0:01:04.53,0:01:05.75,Cap,,0,0,0,,{\k78}CLOSED. {\k8}FOR {\k14}THE {\k22}NEXT
+Dialogue: 0,0:01:05.75,0:01:07.39,Cap,,0,0,0,,{\k42}SIXTY {\k66}YEARS, {\k14}THE {\k42}MYSTERY
+Dialogue: 0,0:01:07.39,0:01:08.65,Cap,,0,0,0,,{\k46}ONLY {\k84}GREW.
